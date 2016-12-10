@@ -22,8 +22,8 @@ For more in-depth information, see documentation provided by Illwinter. [MapEdit
 ### Windows:
 
 ### Linux:
-    ~/.steam/steam/steamapps/common/Dominions4/dom4.sh -T --makemap tester --mapscol 0 0 0 255 --mapgcol 0 0 0 255 --mapdscol 0 0 0 255 --mapccol 0 0 0 255 --mapbcol 255 0 0 255 --mapsbcol 255 0 0 255 --mapnoise 0
+    ~/.steam/steam/steamapps/common/Dominions4/dom4.sh -T --makemap tester --mapscol 0 0 0 255 --mapgcol 0 0 0 255 --mapdscol 0 0 0 255 --mapccol 0 0 0 255 --mapbcol 255 0 0 255 --mapsbcol 255 0 0 255 --mapnoise 0 --mapnospr
 
 ### Mac OS X:
     $ cd ~/Library/Application\ Support/Steam/SteamApps/common/Dominions4
-    $ ./Dominions4.app/Contents/MacOS/Dominions4 -T --makemap tester --mapscol 0 0 0 255 --mapgcol 0 0 0 255 --mapdscol 0 0 0 255 --mapccol 0 0 0 255 --mapbcol 255 0 0 255 --mapsbcol 255 0 0 255 --mapnoise 0
+    $ ./Dominions4.app/Contents/MacOS/Dominions4 -T --makemap tester --mapscol 0 0 0 255 --mapgcol 0 0 0 255 --mapdscol 0 0 0 255 --mapccol 0 0 0 255 --mapbcol 255 0 0 255 --mapsbcol 255 0 0 255 --mapnoise 0 --mapnospr
