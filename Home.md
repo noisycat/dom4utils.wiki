@@ -1,8 +1,20 @@
 Welcome to the dom4utils wiki!
+# Purpose
+
+Lots of utilities used for playing or [i]digesting[/i] Dominions 4 games. 
 
 # Roadmap
 
-# Using Dominions 4 random map generator
+1. Province insertion / removal functionality
+2. Province connection by province center distance
+3. Layers for each type of path
+4. Layers for white dots
+5. Layers for province labels
+6. Save into layer preserving image
+
+# Using Dominions 4 Random Map Generator
+
+These are some application specific examples for use with someone who wants to lay down their own images. See documentation provided by Illwinter. [MapEdit Manual](http://www.illwinter.com/dom4/manual_mapedit.pdf)
 
 ## Provide provinces types, dots, and borders, but nothing else, in tester{.map,.rgb}:
 ### Windows:
