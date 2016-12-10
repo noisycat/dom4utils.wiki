@@ -12,7 +12,7 @@ Lots of utilities used for playing or _digesting_ Dominions 4 games.
 5. Layers for province labels
 6. Save into layer preserving image
 
-# Using Dominions 4 Random Map Generator
+# Using Illwinter's Dominions 4 Random Map Generator as a precursor to map_analyze.py
 
 These are some application specific examples for use with someone who wants to lay down their own images. 
 
