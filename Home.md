@@ -14,7 +14,9 @@ Lots of utilities used for playing or _digesting_ Dominions 4 games.
 
 # Using Dominions 4 Random Map Generator
 
-These are some application specific examples for use with someone who wants to lay down their own images. See documentation provided by Illwinter. [MapEdit Manual](http://www.illwinter.com/dom4/manual_mapedit.pdf)
+These are some application specific examples for use with someone who wants to lay down their own images. 
+
+For more in-depth information, see documentation provided by Illwinter. [MapEdit Manual](http://www.illwinter.com/dom4/manual_mapedit.pdf)
 
 ## Provide provinces types, dots, and borders, but nothing else, in tester{.map,.rgb}:
 ### Windows:
