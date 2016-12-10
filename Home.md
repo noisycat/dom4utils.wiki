@@ -1,7 +1,7 @@
 Welcome to the dom4utils wiki!
 # Purpose
 
-Lots of utilities used for playing or [i]digesting[/i] Dominions 4 games. 
+Lots of utilities used for playing or _digesting_ Dominions 4 games. 
 
 # Roadmap
 
